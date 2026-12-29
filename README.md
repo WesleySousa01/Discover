@@ -6,11 +6,11 @@ Página pessoal que reúne, em um só lugar, uma breve apresentação minha e os
 
 ### Desktop
 
-![Página no desktop, com foto, apresentação e três botões de links centralizados](./assets/preview-desktop.png)
+![Página no desktop, com foto, apresentação e três botões de links centralizados](.github/preview-desktop.png)
 
 ### Mobile
 
-<img src="./assets/preview-mobile.png" alt="Página no celular, com os botões ocupando a largura da tela" width="300">
+<img src=".github/preview-mobile.png" alt="Página no celular, com os botões ocupando a largura da tela" width="300">
 
 ## Sobre o projeto
 
